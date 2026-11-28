@@ -1,44 +1,62 @@
 [
-    {
-        "service_code": "EGPCREG",
-        "serviceName": "Ext General Pest Control Services"
-    },
-    {
-        "service_code": "MOSQREG",
-        "serviceName": "Mosquito control Services"
-    },
-    {
-        "service_code": "UPMTREG",
-        "serviceName": "Mosquito & Tick Services"
-    },
-    {
-        "service_code": "TICKREG",
-        "serviceName": "Tick Control Services"
-    },
-      {
-        "service_code": "NTCKREG",
-        "serviceName": "Tick Control Services"
-    },
-    {
-        "service_code": "GPCREG",
-        "serviceName":  "General Pest Control Services"
-    },
-     {
-        "service_code": "UPPDREG",
-        "serviceName":  "Bundled Pest Control Services"
-    },
-       {
-        "service_code": "UPPDXTR",
-        "serviceName":  "Bundled Pest Control Extra Svc"
-    },
-     {
-        "service_code": "EGPCINI",
-        "serviceName":  "Ext General Pest Control Initial"
-    },
-    {
-        "service_code": "EGPCXTR",
-        "serviceName":  "Ext General Pest Control Extra Svc"
-    }
-
+  {
+    "service_code": "EGPCREG",
+    "serviceName": "Ext General Pest Control Services"
+  },
+  {
+    "service_code": "MOSQREG",
+    "serviceName": "Mosquito control Services"
+  },
+  {
+    "service_code": "UPMTREG",
+    "serviceName": "Mosquito & Tick Services"
+  },
+  {
+    "service_code": "TICKREG",
+    "serviceName": "Tick Control Services"
+  },
+  {
+    "service_code": "NTCKREG",
+    "serviceName": "Tick Control Services"
+  },
+  {
+    "service_code": "GPCREG",
+    "serviceName": "General Pest Control Services"
+  },
+  {
+    "service_code": "UPPDREG",
+    "serviceName": "Bundled Pest Control Services"
+  },
+  {
+    "service_code": "UPPDXTR",
+    "serviceName": "Bundled Pest Control Extra Svc"
+  },
+  {
+    "service_code": "EGPCINI",
+    "serviceName": "Ext General Pest Control Initial"
+  },
+  {
+    "service_code": "EGPCXTR",
+    "serviceName": "Ext General Pest Control Extra Svc"
+  },
+  {
+    "service_code": "UPPPREG",
+    "serviceName": "Bundled Pest Control Services"
+  },
+  {
+    "service_code": "UPPREG",
+    "serviceName": "Bundled Pest Control Extra Svc"
+  },
+  {
+    "service_code": "GPCXTR",
+    "serviceName": "General Pest Control Extra Svc"
+  },
+  {
+    "service_code": "BBUGXTR",
+    "serviceName": "Bed Bug Extra Svc"
+  },
+  {
+    "service_code": "BBUG",
+    "serviceName": "Bed Bug Service"
+  }
 ]
-
